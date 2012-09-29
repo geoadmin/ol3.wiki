@@ -1,7 +1,7 @@
 * (done) Architecture for base types, map, renderers (excluding vector rendering), tile layers and sources, interactions, controls and overlays.
 * (done) Basic map; WebGL and DOM renderer.
 * (done) Basic tile layer types (OSM etc.).
-* (done) Basic map interactions and controls (zooming, dragging etc.).
+* (done) Basic map interactions and controls (zooming, dragging, rotating etc.).
 * (in progress) Implement more tile layer sources (WMS etc.).
 * (in progress) User facing API.
 * (in progress) Full library build.
