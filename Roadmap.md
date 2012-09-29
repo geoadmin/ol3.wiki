@@ -17,4 +17,5 @@
 * Implement other OGC formats (port from OpenLayers 2).
 * Architecture for camera.
 * Implement camera.
+* Virtual Globle (Cesium) integration.
 
