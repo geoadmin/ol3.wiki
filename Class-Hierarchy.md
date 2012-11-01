@@ -16,10 +16,14 @@
  +-ol.Collection
  |
  +-ol.Map
+ | |
+ | +-ol.MapExport
  |
  +-ol.layer.Layer
  | |
  | +-ol.layer.TileLayer
+ |   |
+ |   +-ol.layer.TileLayerExport
  |
  +-ol.renderer.Layer
    |
@@ -43,15 +47,25 @@
  |
  +-ol.TileRange
 
++-ol.Store
+ |
+ +-ol.vector.Store
+
 +-ol.control.Control
  |
  +-ol.control.Attribution
+ | |
+ | +-ol.control.AttributionExport
  |
  +-ol.control.DragBox
  |
  +-ol.control.MousePosition
+ | |
+ | +-ol.control.MousePositionExport
  |
  +-ol.control.Zoom
+   |
+   +-ol.control.ZoomExport
 
 +-ol.interaction.Interaction
  |
@@ -59,13 +73,13 @@
  |
  +-ol.interaction.Drag
  | |
- | +-ol.interaction.AltDragRotate
- | |
  | +-ol.interaction.DragPan
  | |
- | +-ol.interaction.ShiftDragRotateAndZoom
+ | +-ol.interaction.DragRotate
  | |
- | +-ol.interaction.ShiftDragZoom
+ | +-ol.interaction.DragRotateAndZoom
+ | |
+ | +-ol.interaction.DragZoom
  |
  +-ol.interaction.Keyboard
  |
@@ -74,6 +88,10 @@
  +-ol.interaction.KeyboardZoom
  |
  +-ol.interaction.MouseWheelZoom
+
++-ol.overlay.Overlay
+ |
+ +-ol.overlay.OverlayExport
 
 +-ol.renderer.Map
  |
@@ -94,6 +112,8 @@
    +-ol.source.BingMaps
    |
    +-ol.source.TileJSON
+   |
+   +-ol.source.TiledWMS
    |
    +-ol.source.XYZ
      |
