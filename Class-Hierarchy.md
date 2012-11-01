@@ -43,10 +43,6 @@
  |
  +-ol.TileRange
 
-+-ol.Store
- |
- +-ol.vector.Store
-
 +-ol.control.Control
  |
  +-ol.control.Attribution
