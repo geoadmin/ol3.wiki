@@ -16,14 +16,10 @@
  +-ol.Collection
  |
  +-ol.Map
- | |
- | +-ol.MapExport
  |
  +-ol.layer.Layer
  | |
  | +-ol.layer.TileLayer
- |   |
- |   +-ol.layer.TileLayerExport
  |
  +-ol.renderer.Layer
    |
@@ -54,18 +50,12 @@
 +-ol.control.Control
  |
  +-ol.control.Attribution
- | |
- | +-ol.control.AttributionExport
  |
  +-ol.control.DragBox
  |
  +-ol.control.MousePosition
- | |
- | +-ol.control.MousePositionExport
  |
  +-ol.control.Zoom
-   |
-   +-ol.control.ZoomExport
 
 +-ol.interaction.Interaction
  |
@@ -90,8 +80,6 @@
  +-ol.interaction.MouseWheelZoom
 
 +-ol.overlay.Overlay
- |
- +-ol.overlay.OverlayExport
 
 +-ol.renderer.Map
  |
