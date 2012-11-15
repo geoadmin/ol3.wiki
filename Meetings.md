@@ -17,7 +17,7 @@
 [5]: https://github.com/openlayers/ol3/pull/76
 [6]: https://github.com/openlayers/ol3/pull/73
 
-## Agenda for 2012-11-15
+## Agenda for 2012-11-15(http://timeanddate.com/worldclock/meetingdetails.html?year=2012&month=11&day=15&hour=16&min=0&sec=0&p1=75&p2=195)
 
 Done since previous meeting (not much):
 
