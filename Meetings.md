@@ -16,3 +16,10 @@
 [4]: https://github.com/openlayers/ol3/issues/84
 [5]: https://github.com/openlayers/ol3/pull/76
 [6]: https://github.com/openlayers/ol3/pull/73
+
+## Agenda for 2012-11-15
+
+Done since previous meeting (not much):
+
+ * Merged Pake (#76)
+ * Fixed DOM renderer issue in FF (#84)
