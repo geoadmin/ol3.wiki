@@ -1,3 +1,10 @@
+## Agenda for [2012-11-15](http://timeanddate.com/worldclock/meetingdetails.html?year=2012&month=11&day=15&hour=16&min=0&sec=0&p1=75&p2=195)
+
+Done since previous meeting (not much):
+
+ * Merged Pake (#76)
+ * Fixed DOM renderer issue in FF (#84)
+
 ## Agenda for [2012-11-08](http://timeanddate.com/worldclock/meetingdetails.html?year=2012&month=11&day=8&hour=16&min=0&sec=0&p1=75&p2=195)
 
  * Animation and Camera, based on [Tim's][1] and [Tom's][2] documents. Tom has just added a document describing what he's started implementing for the Camera.
@@ -16,10 +23,3 @@
 [4]: https://github.com/openlayers/ol3/issues/84
 [5]: https://github.com/openlayers/ol3/pull/76
 [6]: https://github.com/openlayers/ol3/pull/73
-
-## Agenda for [2012-11-15](http://timeanddate.com/worldclock/meetingdetails.html?year=2012&month=11&day=15&hour=16&min=0&sec=0&p1=75&p2=195)
-
-Done since previous meeting (not much):
-
- * Merged Pake (#76)
- * Fixed DOM renderer issue in FF (#84)
