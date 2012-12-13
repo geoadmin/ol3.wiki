@@ -1,3 +1,13 @@
+## Agenda for [2012-12-13](http://timeanddate.com/worldclock/meetingdetails.html?year=2012&month=12&day=13&hour=16&min=0&sec=0&p1=75&p2=195)
+
+OpenLayers 3 Cesium Integration.
+
+ * Where can OL3 help Cesium?
+ * Renderer architecture review?
+ * What an OL3 Cesium integration can look like?
+ * Will OL3 expose Cesium objects?
+ * "Bringing 3D to OpenLayers 3 with Cesium" presentation at FOSS4G NA
+
 ## Agenda for [2012-11-15](http://timeanddate.com/worldclock/meetingdetails.html?year=2012&month=11&day=15&hour=16&min=0&sec=0&p1=75&p2=195)
 
 Done since previous meeting (not much):
