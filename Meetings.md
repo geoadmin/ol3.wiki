@@ -3,7 +3,7 @@
 OpenLayers 3 Cesium Integration.
 
  * Where can OL3 help Cesium?
- * Renderer architecture review?
+ * When can AGI help? (renderer architecture review, etc.)
  * What an OL3 Cesium integration can look like?
  * Will OL3 expose Cesium objects?
  * "Bringing 3D to OpenLayers 3 with Cesium" presentation at FOSS4G NA?
