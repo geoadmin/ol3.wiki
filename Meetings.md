@@ -1,6 +1,6 @@
 ## Agenda for [2013-01-10](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=1&day=10&hour=16&min=0&sec=0&p1=75&p2=195)
 
- * Work done by Camptocamp: view, pure transform DOM renderer, beyond image tiles, frame state and animation
+ * Work done by Camptocamp: view, WebGL renderer clean-ups, Plovr, pure transform DOM renderer, beyond image tiles, frame state and animation
  * Work done by OpenGeo
  * Work done by Terrestris
  * Project tracking (Trello?)
