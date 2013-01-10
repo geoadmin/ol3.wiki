@@ -4,6 +4,7 @@
  * Work done by OpenGeo
  * Work done by Terrestris
  * Project tracking (Trello?)
+ * Next steps
  * Cesium integration
 
 ## Agenda for [2012-12-13](http://timeanddate.com/worldclock/meetingdetails.html?year=2012&month=12&day=13&hour=16&min=0&sec=0&p1=75&p2=195)
