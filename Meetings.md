@@ -5,7 +5,7 @@
  * Work done by Terrestris
  * Work in progress by Camptocamp: touch interactions, tile queue improvements, kinetic panning, Cesium integration
  * Work in progress by OpenGeo: vector
- * Work in progress ny Terrestris: pan zoom bar control
+ * Work in progress by Terrestris: pan zoom bar control
  * Next steps
 
 
