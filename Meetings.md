@@ -1,3 +1,14 @@
+## Agenda for [2013-01-17](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=1&day=17&hour=16&min=0&sec=0&p1=75&p2=195)
+
+ * Work done by Camptocamp: tile queue, animation framework, canvas renderer, postrender events, mouse position control, attribution control, interaction hints, WebGL renderer performance improvements, Trello, miscellaneous bug fixes and improvments
+ * Work done by OpenGeo: validity extent
+ * Work done by Terrestris
+ * Work in progress by Camptocamp: touch interactions, tile queue improvements, kinetic panning
+ * Work in progress by OpenGeo: vector
+ * Work in progress ny Terrestris: pan zoom bar control
+ * Next steps
+
+
 ## Agenda for [2013-01-10](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=1&day=10&hour=16&min=0&sec=0&p1=75&p2=195)
 
  * Work done by Camptocamp: view, WebGL renderer clean-ups, Plovr, pure transform DOM renderer, beyond image tiles, frame state and animation
