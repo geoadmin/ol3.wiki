@@ -3,7 +3,7 @@
  * Work done by Camptocamp: tile queue, animation framework, canvas renderer, postrender events, mouse position control, attribution control, interaction hints, WebGL renderer performance improvements, Trello, miscellaneous bug fixes and improvments
  * Work done by OpenGeo: validity extent
  * Work done by Terrestris
- * Work in progress by Camptocamp: touch interactions, tile queue improvements, kinetic panning
+ * Work in progress by Camptocamp: touch interactions, tile queue improvements, kinetic panning, Cesium integration
  * Work in progress by OpenGeo: vector
  * Work in progress ny Terrestris: pan zoom bar control
  * Next steps
