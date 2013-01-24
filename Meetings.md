@@ -1,3 +1,5 @@
+## Agenda for [2013-01-24](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=1&day=24&hour=16&min=0&sec=0&p1=75&p2=195)
+
 ## Agenda for [2013-01-17](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=1&day=17&hour=16&min=0&sec=0&p1=75&p2=195)
 
  * Work done by Camptocamp: tile queue, animation framework, canvas renderer, postrender events, mouse position control, attribution control, interaction hints, animated zoom, WebGL renderer performance improvements, Trello, miscellaneous bug fixes and improvments
