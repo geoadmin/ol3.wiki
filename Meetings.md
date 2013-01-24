@@ -2,7 +2,7 @@
 
 Work done:
 
- * Heapify-based tile queue
+ * Heapify-based tile queue (now dropping tiles)
  * Tile cache expiration
  * Texture cache expiration
  * Animated zooming
