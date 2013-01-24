@@ -20,7 +20,7 @@ Ongoing work:
 Things to discuss:
 
  * Overlay https://github.com/openlayers/ol3/pull/148
- * ...
+ * Defer loading of tiles and adding of interim tiles to the DOM (mobile performance)
 
 ## Agenda for [2013-01-17](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=1&day=17&hour=16&min=0&sec=0&p1=75&p2=195)
 
