@@ -1,8 +1,30 @@
 ## Agenda for [2013-01-24](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=1&day=24&hour=16&min=0&sec=0&p1=75&p2=195)
 
+Work done:
+
+ * Heapify-based tile queue
+ * Tile cache expiration
+ * Texture cache expiration
+ * Animated zooming
+
+Ongoing work:
+
+ * Touch interaction (@fredj)
+ * Kinetic pan (@bbinet)
+ * Single image source/layer (@elemoine)
+ * Canvas renderer optimization (@twpayne)
+ * Zoom slider (@marcjansen)
+ * Vector (@tschaub, @ahocevar)
+ * ...
+
+Things to discuss:
+
+ * Overlay https://github.com/openlayers/ol3/pull/148
+ * ...
+
 ## Agenda for [2013-01-17](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=1&day=17&hour=16&min=0&sec=0&p1=75&p2=195)
 
- * Work done by Camptocamp: tile queue, animation framework, canvas renderer, postrender events, mouse position control, attribution control, interaction hints, animated zoom, WebGL renderer performance improvements, Trello, miscellaneous bug fixes and improvments
+ * Work done by Camptocamp: tile queue, animation framework, canvas renderer, postrender events, mouse position control, attribution control, interaction hints, animated zoom, WebGL renderer performance improvements, Trello, miscellaneous bug fixes and improvements
  * Work done by OpenGeo: validity extent
  * Work done by Terrestris
  * Work in progress by Camptocamp: touch interactions, tile queue improvements, kinetic panning, Cesium integration
