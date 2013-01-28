@@ -1,3 +1,7 @@
+## Agenda for [2013-01-31](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=1&day=31&hour=16&min=0&sec=0&p1=75&p2=195)
+
+ * Code Sprint Dates (http://doodle.com/wxi2a7s7ywr4pcxm)
+
 ## Agenda for [2013-01-24](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=1&day=24&hour=16&min=0&sec=0&p1=75&p2=195)
 
 Work done:
