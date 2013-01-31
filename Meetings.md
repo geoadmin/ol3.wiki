@@ -20,6 +20,7 @@ Ongoing work:
  * WMTS data source (@bbinet)
  * Zoom slider (@marcjansen)
  * Vector (@tschaub, @ahocevar)
+ * WMS GetCapabilities parser (@bartvde)
 
 Any other business:
 
