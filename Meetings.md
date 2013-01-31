@@ -1,5 +1,9 @@
 ## Agenda for [2013-01-31](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=1&day=31&hour=16&min=0&sec=0&p1=75&p2=195)
 
+Introduction:
+
+ * Small feedback from yesterday's management conference call (between the directors of the companies) and process discussion
+ 
 Work done:
 
  * Single Image layer, DOM and Canvas renderers, attribution (see below)
