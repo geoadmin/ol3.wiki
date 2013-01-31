@@ -1,5 +1,24 @@
 ## Agenda for [2013-01-31](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=1&day=31&hour=16&min=0&sec=0&p1=75&p2=195)
 
+Work done:
+
+ * Single Image layer, DOM and Canvas renderers, attribution (see below)
+ * Kinetic panning (@bbinet)
+ * Test fixes (@elemoine)
+ * Initial Cesium integration (@bagnell, @elemoine)
+ * Miscellaneous bug fixes and improvements
+
+Ongoing work:
+
+ * Touch interaction (@fredj)
+ * WebGL Single Image layer renderer (@elemoine, @twpayne, @bbinet, @fredj)
+ * Canvas renderer optimization (@twpayne)
+ * WMTS data source (@bbinet)
+ * Zoom slider (@marcjansen)
+ * Vector (@tschaub, @ahocevar)
+
+Any other business:
+
  * Code Sprint Dates (http://doodle.com/wxi2a7s7ywr4pcxm)
 
 ## Agenda for [2013-01-24](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=1&day=24&hour=16&min=0&sec=0&p1=75&p2=195)
