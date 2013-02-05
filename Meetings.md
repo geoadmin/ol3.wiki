@@ -1,4 +1,4 @@
-## Agenda for [2013-01-31](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=2&day=7&hour=16&min=0&sec=0&p1=75&p2=195)
+## Agenda for [2013-02-07](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=2&day=7&hour=16&min=0&sec=0&p1=75&p2=195)
 
 Meeting dedicated to discussing vector.
 
