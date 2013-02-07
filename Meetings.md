@@ -2,6 +2,8 @@
 
 Meeting dedicated to discussing vector.
 
+ * Talk about opening up this dev meeting to other folks.
+
 
 ## Agenda for [2013-01-31](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=1&day=31&hour=16&min=0&sec=0&p1=75&p2=195)
 
