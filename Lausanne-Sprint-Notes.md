@@ -32,6 +32,8 @@
 
 ## March 4th
 
+### Work done and work in progress
+
 * Eric:
  * Fixed the hosted examples.
  * Wrote a PhantomJS script to check the examples at precommit time.
@@ -60,4 +62,7 @@
 * Fred
  * Fixed touch interaction issues.
  * Work on animation cancellation.
+* Marc
+ * Will do a PR for the ZoomSlider.
+
 
