@@ -58,11 +58,31 @@
 * Andreas
  * Worked on rule-based styling.
  * Added support for multiple symbolizers per feature.
- * Will work on
+ * Will work on WMS projection from view.
 * Fred
  * Fixed touch interaction issues.
  * Work on animation cancellation.
 * Marc
  * Will do a PR for the ZoomSlider.
+
+## March 5th
+
+* Tim
+ * Worked on restructuring the shared vertex arrays.
+ * Will work on an example showing a more complex style configuration.
+* Bart
+ * Worked on KML. Finished style parsing.
+ * Worked on the write part of the KML format.
+* Andreas
+ * Finished "Projection from view" work. #268
+ * Will work external graphics for points.
+* Eric
+ * Worked on interaction improvements (animation).
+* Fred
+ * Worked with Eric on interactions.
+ * Will fix pinch and kinetic issues.
+* Bruno
+ * Worked on the WMTS source and grid. PR to come.
+ 
 
 
