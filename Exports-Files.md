@@ -6,7 +6,7 @@ Alongside js files the src dir includes "exports files" (e.g. `src/ol/map.export
 ```
 
 
-This declares that the `ol.Map` symbol, and that the `ol.Map.prototype.getControls` property, should be exported, i.e. made available to lib users.
+This declares that the `ol.Map` symbol, and that the `ol.Map.prototype.addLayer` property, should be exported, i.e. made available to lib users.
 
 Exports files are processed by the `bin/generate-exports` script, using its `--exports` switch. This script receives a list of exports files as its input, and outputs `@exportSymbol` and `@exportProperty` statements. The `build.py` script places the output of the `generate-exports --exports` command in the `build/src/external/src/exports.js` file. This js file is then used as an input file for the `ol.js` build (see `build/ol.json`).
 
