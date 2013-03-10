@@ -2,7 +2,7 @@ Alongside js files the src dir includes "exports files" (e.g. `src/ol/map.export
 
 ```
 @exportClass ol.Map ol.MapOptions
-@exportProperty ol.Map.prototype.getControls
+@exportProperty ol.Map.prototype.addLayer
 ```
 
 
