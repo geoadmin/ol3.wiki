@@ -2,6 +2,8 @@
 
  * Documentation
  * WebGL vector
+ * View config object to Map constructor (https://github.com/openlayers/ol3/pull/400)
+ * Restructuring README, CONTRIBUTING, and adding Developer Guide 
 
 ## Agenda and meeting minutes for [2013-03-14](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=3&day=14&hour=16&min=0&sec=0&p1=75&p2=195)
 
