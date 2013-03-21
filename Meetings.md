@@ -1,6 +1,52 @@
 ## Agenda and meeting minutes for [2013-03-14](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=3&day=14&hour=16&min=0&sec=0&p1=75&p2=195)
 
-https://docs.google.com/document/d/1fIkehZ4T40BMnSUBa5G4qPJPZtfy0MfI0oy_0Nnjsfs/edit#
+### Meeting minutes
+
+Community Infrastructure
+
+1. Central place to get information
+
+   Chris Holmes: We need to have a central place to get information about ol3 (where newcomers can be pointed to to get started and understand what is going on). Let’s decide where and how and take action.
+
+   Decision: landing page on github page. Wiki for “getting started”, examples with explanation, …
+
+   Who: Bart proposes to take care of this.
+
+2. Getting Started / how to contribute guide
+
+   Based on the current Readme. Let’s extend and complete it (ex: examples should be added for each new feature)
+
+   Target: contributors (getting started guide for application developer will come later)
+
+   Who: Eric and Bart
+
+3. First Public release
+
+   April 10: first public alpha release. -> communication and information for app developer who wants to try things.
+
+4. Roadmap
+
+   Publish the Roadmap, without date
+
+   Who: Benoît
+
+5. API doc
+
+   Work on API doc. Check if we use the right tool.
+
+   Who: Andreas.
+
+6. Getting application developer in:
+
+   Eric to check how application developers (not OL3 contributor) can help (probably mostly by testing)
+
+Technical Stuff
+
+1. Eric opens the discussion about issue 340 regarding map API. Working on it. Comments welcome.
+
+2. Discussion regarding the vector work is postponed until we can get Andreas and/or Tim in.
+
+(https://docs.google.com/document/d/1fIkehZ4T40BMnSUBa5G4qPJPZtfy0MfI0oy_0Nnjsfs/edit#)
 
 ## Agenda for [2013-02-07](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=2&day=7&hour=16&min=0&sec=0&p1=75&p2=195)
 
