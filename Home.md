@@ -5,7 +5,7 @@
 ## Resources
 
 * [[Developer Guide]]
-* [[Export Files]]
+* [[Exports Files]]
 
 ## Working Docs
 
