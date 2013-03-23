@@ -11,6 +11,7 @@
 
 (May be in-progress, or even outdated.)
 
+ * [[Use Cases]]
  * [[Animation Cases]]
  * [[Camera, Animation and Frame State]]
  * [[API & Defaults Discussion]]
