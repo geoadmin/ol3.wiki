@@ -115,3 +115,7 @@ Map rotation is useful, for example so that "up" corresponds to the direction in
 ### Sub-feature styling
 
 The user wishes to style a feature, e.g. a line string, according to some value that varies across the feature.  It should be possible to "sub-style" a feature, e.g. to vary the color of a GPS tracklog by the speed of movement at that point.
+
+### Vector simplification
+
+The user has vector features with a high number of points. To render the feature efficiently it should be possible to (automatically) simplify features based on the current zoom level. Only the visible part should be rendered if the user has zoomed into the feature.
