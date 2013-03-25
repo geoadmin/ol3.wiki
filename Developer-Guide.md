@@ -123,9 +123,9 @@ Run examples without Plovr:
 The examples can also be run against the `ol.js` standalone lib, without Plovr,
 just like the examples
 [hosted](http://openlayers.github.com/ol3/master/examples/) on GitHub. Start by
-executing the `hostexamples` build target:
+executing the `host-examples` build target:
 
-    $ ./build.py hostexamples
+    $ ./build.py host-examples
     
 This will build `ol.js`, `ol-simple.js`, `ol-whitespace.js`, and `ol.css`,
 create the examples index page, and copy everything to
