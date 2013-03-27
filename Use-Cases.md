@@ -90,7 +90,7 @@ _Questions/comments from Eric:_
 
 In my alternative, and based on my comments for the previous use-case, the app would add features to the store.
 
-** Alternative 2**
+**Alternative 2**
 
 var vector = new ol.layer.Vector({
   source: new ol.source.Vector({
