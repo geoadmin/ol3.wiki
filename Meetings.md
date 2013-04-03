@@ -1,5 +1,10 @@
 ## Agenda and meeting minutes for [2013-04-04](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=4&day=4&hour=16&min=0&sec=0&p1=75&p2=195)
 
+* API doc status
+* Plovr-free development
+* Vector Architecture and Map/Layer/Source data model (Use-Cases wiki page)
+* Cesium (status and future of cesium branch)
+
 ## Agenda and meeting minutes for [2013-03-21](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=3&day=21&hour=16&min=0&sec=0&p1=75&p2=195)
 
  * Documentation
