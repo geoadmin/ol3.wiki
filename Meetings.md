@@ -4,6 +4,7 @@
 * Plovr-free development
 * Vector Architecture and Map/Layer/Source data model (Use-Cases wiki page)
 * Cesium (status and future of cesium branch)
+* First alpha release (10 April)
 
 ## Agenda and meeting minutes for [2013-03-21](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=3&day=21&hour=16&min=0&sec=0&p1=75&p2=195)
 
