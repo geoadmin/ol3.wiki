@@ -1,3 +1,10 @@
+## Agenda and meeting minutes for [2013-10-04](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=4&day=10&hour=16&min=0&sec=0&p1=75&p2=195)
+
+* Alpha release
+* What PRs to merge before releasing?
+* Where to host ol.js/ol.css?
+* What about ol3js.org?
+
 ## Agenda and meeting minutes for [2013-04-04](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=4&day=4&hour=16&min=0&sec=0&p1=75&p2=195)
 
 * API doc status
