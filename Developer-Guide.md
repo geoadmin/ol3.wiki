@@ -99,9 +99,17 @@ To run the `check` target use:
 
     $ ./build.py check
 
+If you get this error
+
+    ReferenceError: Can't find variable: goog
+
+      file:///home/elemoine/public_html/openlayers/ol3/test/ol.html:67
+    Failed to start mocha: Init timeout
+
+it means that you don't have the Plovr server running.
+
 If you want to run the full suite of integration tests, see "Running the integration
 tests" below.
-
 
 ## Running examples
 
@@ -155,6 +163,15 @@ test` on the console (headless testing with PhantomJS, make sure to install it
 first from http://phantomjs.org/download.html).
 
 See also the test-specific [README](test/README.md).
+
+If you get this error
+
+    ReferenceError: Can't find variable: goog
+
+      file:///home/elemoine/public_html/openlayers/ol3/test/ol.html:67
+    Failed to start mocha: Init timeout
+
+it means that you don't have the Plovr server running.
 
 ## Running the integration tests
 
