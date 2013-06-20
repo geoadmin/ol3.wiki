@@ -211,7 +211,7 @@ You can use `simple.js` and `simple.html` as templates for new examples.
 serve` triggers the `examples` target which creates a Plovr JSON file for each
 example.
 
-### Use of the `goog` namespace
+### Use of the `goog` namespace in examples
 
 Short story: the OL3 examples should not use the `goog` namespace, except
 for `goog.require`.
