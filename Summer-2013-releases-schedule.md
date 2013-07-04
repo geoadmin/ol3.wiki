@@ -1,5 +1,3 @@
-## Summer 2013 releases schedule
-
 Every two Thursdays.
 
 * Thu Jun 26 - [r3.0.0-alpha.2](https://github.com/openlayers/ol3/releases/r3.0.0-alpha.2)
