@@ -5,3 +5,4 @@ Every two Thursdays.
 * Thu Jul 25 - r3.0.0-alpha.4
 * Thu Aug 08 - r3.0.0-alpha.5
 * Thu Aug 22 - r3.0.0-alpha.6
+* Thu Sep 05 - r3.0.0-alpha.7
