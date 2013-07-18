@@ -29,6 +29,8 @@ Both `npm install` and `npm install ol3` will process the `package.json` depende
 
 ### Current Situation
 
+**WIP** - this is an attempt to map what build.py currently does for various targets
+
 * build - build `ol.css`, `ol.js`, `ol-simple.js` and `ol-whitespace.js`
 
 * check - runs `lint`, builds `ol.css`, `ol-all.js`, runs `test` 
@@ -65,13 +67,15 @@ Both `npm install` and `npm install ol3` will process the `package.json` depende
 
 * host-examples - runs `build`, `host-resources`, `examples`
 
-## NPM scripts required
+## NPM scripts
 
 * postinstall - grunt install
 
 * test - what Tim did!
 
-* build - build ol.js, ol-simple.js, ol-whitespace.js (touch ol.css)
+* build - grunt build
+
+* doc - grunt doc
 
 * lint - grunt lint 
 
@@ -83,12 +87,23 @@ Both `npm install` and `npm install ol3` will process the `package.json` depende
 
 ### Grunt Tasks
 
+what grunt tasks are required (based on npm script targets) and how we can potentially satisfy them
+
 * install - (custom code here) install / update dependencies
 
-* todo ([https://npmjs.org/package/grunt-todos](https://npmjs.org/package/grunt-todos))
+  * [http://dl.google.com/closure-compiler/compiler-latest.zip](http://dl.google.com/closure-compiler/compiler-latest.zip)
+  
+  * [http://closure-library.googlecode.com/files/closure-library-20130212-95c19e7f0f5f.zip](http://closure-library.googlecode.com/files/closure-library-20130212-95c19e7f0f5f.zip) - **or** `git clone https://code.google.com/p/closure-library/ build/closure-library`
 
-* lint - ([https://npmjs.org/package/grunt-gjslint](https://npmjs.org/package/grunt-gjslint) which uses [https://github.com/jmendiara/node-closure-linter-wrapper](https://github.com/jmendiara/node-closure-linter-wrapper))
+* todo - [https://npmjs.org/package/grunt-todos](https://npmjs.org/package/grunt-todos)
 
+* lint - [https://npmjs.org/package/grunt-gjslint](https://npmjs.org/package/grunt-gjslint) which uses [https://github.com/jmendiara/node-closure-linter-wrapper](https://github.com/jmendiara/node-closure-linter-wrapper)
+
+* build - [https://npmjs.org/package/grunt-closure-compiler](https://npmjs.org/package/grunt-closure-compiler)
+
+  * build ol.js, ol-simple.js, ol-whitespace.js (touch ol.css)
+
+* doc - [https://npmjs.org/package/grunt-jsdoc](https://npmjs.org/package/grunt-jsdoc)
 ## Notes and Information
 
 ### Related issues and PRs
