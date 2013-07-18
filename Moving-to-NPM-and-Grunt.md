@@ -11,9 +11,9 @@ The actual development tasks will be run via [Grunt](gruntjs.com).  Grunt requir
 ## Installation
 
 ### From Source
-`git clone https://github.com/openlayers/ol3.git`
-`cd ol3`
-`npm install`
+`git clone https://github.com/openlayers/ol3.git
+cd ol3
+npm install`
 
 ### From NPM
 
@@ -72,6 +72,8 @@ Both `npm install` and `npm install ol3` will process the `package.json` depende
 * postinstall - grunt install
 
 * test - what Tim did!
+
+* integration-test - does this make sense if the examples are no longer _built_?
 
 * build - grunt build
 
