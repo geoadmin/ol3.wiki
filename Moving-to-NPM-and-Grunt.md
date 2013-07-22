@@ -164,6 +164,13 @@ what grunt tasks are required (based on npm script targets) and how we can poten
 
 ## Notes and Related Information
 
+### Packages to investigate/watch
+
+from @probins:
+
+* there is a node port of calcdeps.py https://github.com/bramstein/calcdeps I have been trying this and am getting error msgs when running with ol3, but these may be due to my setup. It would be interesting to know if others also see these errors
+*  there is also an effort to get jsdoc to run under node https://github.com/jsdoc3/jsdoc/issues/93
+
 ### Dependencies
 
 Java and Python will likely continue to be dependencies of the system configuration required to run the build tools because of the use of the closure compiler (java) and gjslint (python).
