@@ -1,4 +1,4 @@
-## How to update OL3 gh-pages Documentation.
+## How to update OL3 gh-pages Documentation
 
 First check if your master folder is up to date using 
 
